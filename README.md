@@ -136,11 +136,6 @@ Business Insight
 
 ![Top Products](images/top_products.png)
 
-### Revenue Distribution
-
-![Revenue Distribution](images/revenue_distribution.png)
-
----
 
 ## 📈 SQL Analysis
 
